@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MainCrafts - Build Smarter Digital Experiences</title>
+  <meta name="description" content="MainCrafts delivers next-generation web applications, ultra-fast cloud architectures, and intelligent digital solutions." />
+  
+  <!-- Google Fonts: Outfit (Headings) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons 6.5.1 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar-header" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo" aria-label="MainCrafts Home">
+        <div class="logo-icon-wrapper">
+          <i class="fa-solid fa-cubes-stacked"></i>
+        </div>
+        <span class="brand-name">Main<span class="highlight">Crafts</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#features" class="nav-link">Features</a>
+          </li>
+          <!-- Dropdown under Services -->
+          <li class="nav-item dropdown">
+            <a href="#services" class="nav-link dropdown-toggle" id="servicesDropdownToggle" role="button" aria-expanded="false">
+              Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+            </a>
+            <ul class="dropdown-menu" id="servicesDropdownMenu">
+              <li>
+                <a href="#services-web" class="dropdown-item">
+                  <div class="dropdown-icon"><i class="fa-solid fa-code"></i></div>
+                  <div class="dropdown-text">
+                    <strong>Web Development</strong>
+                    <span>High performance web applications</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#services-ui" class="dropdown-item">
+                  <div class="dropdown-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                  <div class="dropdown-text">
+                    <strong>UI/UX Design</strong>
+                    <span>Stunning modern interfaces</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#services-cloud" class="dropdown-item">
+                  <div class="dropdown-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                  <div class="dropdown-text">
+                    <strong>Cloud & DevOps</strong>
+                    <span>Scalable serverless infrastructure</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#services-ai" class="dropdown-item">
+                  <div class="dropdown-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                  <div class="dropdown-text">
+                    <strong>AI & Automation</strong>
+                    <span>Intelligent workflow optimization</span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+
+        <div class="mobile-nav-cta">
+          <button class="btn btn-primary open-modal-btn">Get Started</button>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary header-cta-btn open-modal-btn">Get Started</button>
+        <!-- Mobile Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars hamburger-icon"></i>
+          <i class="fa-solid fa-xmark close-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg-glow blob-1"></div>
+      <div class="hero-bg-glow blob-2"></div>
+      
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span class="badge-text">Next-Gen Digital Platform 2.0</span>
+            <i class="fa-solid fa-arrow-right badge-arrow"></i>
+          </div>
+
+          <h1 class="hero-title">
+            Build Smarter with <span class="gradient-text">MainCrafts</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Empower your startup with blazing-fast web infrastructure, modern user experiences, and automated AI workflows crafted to scale endlessly.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg open-modal-btn">
+              <span>Get Started</span>
+              <i class="fa-solid fa-sparkles"></i>
+            </button>
+            <a href="#features" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-circle-play"></i>
+              <span>Explore Features</span>
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="avatars-group">
+              <div class="avatar-circle">JD</div>
+              <div class="avatar-circle">AS</div>
+              <div class="avatar-circle">MK</div>
+              <div class="avatar-circle">+5k</div>
+            </div>
+            <div class="proof-text">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <span>Trusted by 5,000+ innovative tech creators</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glassmorphism Visual Showcase -->
+        <div class="hero-visual">
+          <div class="glass-card main-preview-card">
+            <div class="card-header-bar">
+              <div class="window-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-title">maincrafts.config.ts</span>
+              <span class="status-badge"><i class="fa-solid fa-check"></i> Active</span>
+            </div>
+
+            <div class="code-editor-preview">
+              <div class="code-line"><span class="c-keyword">import</span> { <span class="c-func">createCraftEngine</span> } <span class="c-keyword">from</span> <span class="c-str">'@maincrafts/core'</span>;</div>
+              <div class="code-line">&nbsp;</div>
+              <div class="code-line"><span class="c-keyword">export default</span> <span class="c-func">createCraftEngine</span>({</div>
+              <div class="code-line indent"><span class="c-prop">performance</span>: <span class="c-str">'ultra-fast'</span>,</div>
+              <div class="code-line indent"><span class="c-prop">responsive</span>: <span class="c-bool">true</span>,</div>
+              <div class="code-line indent"><span class="c-prop">scalability</span>: <span class="c-num">100000</span>,</div>
+              <div class="code-line indent"><span class="c-prop">security</span>: <span class="c-str">'military-grade'</span></div>
+              <div class="code-line">});</div>
+            </div>
+
+            <!-- Floating Stat Badges -->
+            <div class="floating-badge badge-top-right">
+              <div class="badge-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div class="badge-info">
+                <span class="val">99.9%</span>
+                <span class="lbl">Speed Index</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <div class="badge-icon icon-shield"><i class="fa-solid fa-shield-cat"></i></div>
+              <div class="badge-info">
+                <span class="val">Zero Latency</span>
+                <span class="lbl">Global CDN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="99.99">99.99%</h3>
+          <p class="stat-label">Uptime SLA</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="10">10x</h3>
+          <p class="stat-label">Faster Deployment</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="50">50k+</h3>
+          <p class="stat-label">Global Projects</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="24">24/7</h3>
+          <p class="stat-label">Dedicated Support</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Core Features</span>
+          <h2 class="section-title">Engineered for Superior Performance</h2>
+          <p class="section-subtitle">
+            Everything you need to launch, scale, and optimize your web applications with confidence.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1: Fast -->
+          <div class="feature-card">
+            <div class="feature-icon-box color-fast">
+              <i class="fa-solid fa-bolt-lightning"></i>
+            </div>
+            <h3 class="feature-card-title">Lightning Fast</h3>
+            <p class="feature-card-desc">
+              Optimized code pipelines and serverless caching ensure near-instantaneous page loads and smooth user interactions.
+            </p>
+            <ul class="feature-checklist">
+              <li><i class="fa-solid fa-check"></i> Sub-100ms response time</li>
+              <li><i class="fa-solid fa-check"></i> Edge caching enabled</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Responsive -->
+          <div class="feature-card">
+            <div class="feature-icon-box color-responsive">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3 class="feature-card-title">Fully Responsive</h3>
+            <p class="feature-card-desc">
+              Pixel-perfect adaptive layouts tailored for every device viewport from mobile displays to ultra-wide desktop screens.
+            </p>
+            <ul class="feature-checklist">
+              <li><i class="fa-solid fa-check"></i> Mobile-first grid architecture</li>
+              <li><i class="fa-solid fa-check"></i> Fluid typography & scaling</li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Scalable -->
+          <div class="feature-card">
+            <div class="feature-icon-box color-scalable">
+              <i class="fa-solid fa-cubes-stacked"></i>
+            </div>
+            <h3 class="feature-card-title">Scalable Architecture</h3>
+            <p class="feature-card-desc">
+              Modular components and auto-scaling microservices designed to easily handle millions of concurrent users seamlessly.
+            </p>
+            <ul class="feature-checklist">
+              <li><i class="fa-solid fa-check"></i> Distributed multi-region setup</li>
+              <li><i class="fa-solid fa-check"></i> Zero-downtime upgrades</li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Secure -->
+          <div class="feature-card">
+            <div class="feature-icon-box color-secure">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="feature-card-title">Ironclad Security</h3>
+            <p class="feature-card-desc">
+              Enterprise encryption, automated threat detection, and strict compliance protection built into every single layer.
+            </p>
+            <ul class="feature-checklist">
+              <li><i class="fa-solid fa-check"></i> End-to-end TLS encryption</li>
+              <li><i class="fa-solid fa-check"></i> Automated vulnerability guards</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (Detailed overview corresponding to navigation dropdown) -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Our Specialized Services</span>
+          <h2 class="section-title">End-to-End Solutions for Modern Creators</h2>
+          <p class="section-subtitle">
+            From initial design concepts to cloud deployment, MainCrafts powers every phase of your product lifecycle.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-box" id="services-web">
+            <div class="service-header">
+              <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Web Development</h3>
+            </div>
+            <p>Full-stack web applications built with modern frameworks, high performance standards, and clean maintainable code.</p>
+            <a href="#contact" class="service-link open-modal-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-box" id="services-ui">
+            <div class="service-header">
+              <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              <h3>UI/UX & Brand Design</h3>
+            </div>
+            <p>Captivating, ergonomic user interfaces designed to wow users, drive conversions, and deliver fluid user journeys.</p>
+            <a href="#contact" class="service-link open-modal-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-box" id="services-cloud">
+            <div class="service-header">
+              <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+              <h3>Cloud Infrastructure</h3>
+            </div>
+            <p>High-availability DevOps pipelines, serverless deployments, and automated monitoring for maximum efficiency.</p>
+            <a href="#contact" class="service-link open-modal-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-box" id="services-ai">
+            <div class="service-header">
+              <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <h3>AI & Automation</h3>
+            </div>
+            <p>Custom artificial intelligence integrations, neural data processing, and workflow automation tailored for growth.</p>
+            <a href="#contact" class="service-link open-modal-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-card">
+          <div class="cta-banner-content">
+            <h2>Ready to Elevate Your Digital Product?</h2>
+            <p>Join thousands of developers and tech teams building the future with MainCrafts today.</p>
+          </div>
+          <div class="cta-banner-action">
+            <button class="btn btn-light btn-lg open-modal-btn">
+              <span>Start Building Free</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Application Modal -->
+    <div class="modal-overlay" id="contactModal" aria-hidden="true" role="dialog">
+      <div class="modal-card">
+        <button class="modal-close-btn" id="closeModalBtn" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-header">
+          <div class="modal-logo">
+            <i class="fa-solid fa-cubes-stacked"></i>
+          </div>
+          <h3>Get Started with MainCrafts</h3>
+          <p>Fill out the form below and our team will connect with you within 24 hours.</p>
+        </div>
+
+        <form class="modal-form" id="contactForm">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="fullName" placeholder="John Doe" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Work Email</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="email" placeholder="john@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="serviceInterest">Interested Service</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-list-check"></i>
+              <select id="serviceInterest">
+                <option value="web">Web Development</option>
+                <option value="uiux">UI/UX Design</option>
+                <option value="cloud">Cloud Infrastructure</option>
+                <option value="ai">AI Solutions</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Overview</label>
+            <div class="input-wrapper text-area-wrapper">
+              <i class="fa-solid fa-comment-dots"></i>
+              <textarea id="message" rows="3" placeholder="Tell us about your project goals..." required></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <span>Submit Application</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+
+        <div class="modal-success" id="modalSuccess" style="display: none;">
+          <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h4>Application Received!</h4>
+          <p>Thank you for reaching out. A MainCrafts specialist will contact you shortly.</p>
+          <button class="btn btn-secondary" id="closeSuccessBtn">Close Window</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <div class="logo-icon-wrapper">
+            <i class="fa-solid fa-cubes-stacked"></i>
+          </div>
+          <span class="brand-name">Main<span class="highlight">Crafts</span></span>
+        </a>
+        <p class="footer-desc">
+          Crafting high-grade digital experiences, scalable cloud systems, and intelligent applications for forward-thinking teams.
+        </p>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-column">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services-web">Web Development</a></li>
+            <li><a href="#services-ui">UI/UX Design</a></li>
+            <li><a href="#services-cloud">Cloud Solutions</a></li>
+            <li><a href="#services-ai">AI Systems</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Legal & Support</h4>
+          <ul>
+            <li><a href="#privacy" id="privacyLink">Privacy Policy</a></li>
+            <li><a href="#terms" id="termsLink">Terms of Service</a></li>
+            <li><a href="#contact" class="open-modal-btn">Contact Support</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p class="copyright">&copy; 2025 MainCrafts Inc. All rights reserved.</p>
+        <div class="footer-policy-links">
+          <a href="#privacy" id="privacyLinkBottom">Privacy Policy</a>
+          <span class="sep">|</span>
+          <a href="#terms" id="termsLinkBottom">Terms</a>
+          <span class="sep">|</span>
+          <a href="#contact" class="open-modal-btn">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Generic Info Modal for Privacy / Terms -->
+  <div class="modal-overlay" id="infoModal" aria-hidden="true" role="dialog">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="closeInfoModalBtn" aria-label="Close info modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-header">
+        <h3 id="infoModalTitle">Policy & Terms</h3>
+      </div>
+      <div class="modal-body-content" id="infoModalContent">
+        <!-- Dynamic Content -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
